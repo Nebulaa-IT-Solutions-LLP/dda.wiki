@@ -1,3 +1,19 @@
+## 9.0.0.0 (May 2, 2024)
+**Bug Fixed in the release:**
+* Encountering error with exporting emails with no subjects to a ZIP file.
+* We faced solution dependency issues within a vanilla environment, preventing the installation of the product using Package Deployer.
+* Encountered a CSS content problem when displaying emails in DDA controls. Email content was not rendering as expected compared to Dynamics.
+
+**Features introduced in the release:**
+* **DDA Main control revamping and enhanced user experience**: Previously, the Main DDA control experienced delays in loading data and encountered intermittent UI issues. We have identified the issues and revamp both the code and UI of the Main control, resulting in quicker loading times and seamless display of all email records.
+* **Export to Zip feature enhancement**: We've upgraded the Export to Zip feature. Now, when users export emails to Zip, it's queued, and results are displayed on the "View submitted request" page after a short delay. This enhancement ensures the system operates smoothly without encountering throttling errors.
+* **Introducing the Export to Zip feature on form level control**: Previously, the Export feature was unavailable at the form level control. Now, users have the option to export emails using the form level control, facilitating easier access to this functionality.
+* **Show only archive toggle default setting can be changed by user**: Previously, the "Show only archived email" toggle was defaulting to "on" and was not configurable for users. Now, we've enabled this feature within the Configuration, allowing users to adjust this setting according to their preferences.
+* **Email attachments are accessible to any user withing the organization**:  Previously, email attachments were only accessible to users with SharePoint access. We've now implemented security measures so that attachments can be accessed by any user within the organization.
+* **Deprecating the old form view control and introduced the new form level control as Outlook**: Previously, the form control we utilized is deprecated now. Recently, we introduced a new view control for forms, offering an Outlook email-like experience. This enhancement has led to a more satisfying UI experience for users.
+
+***
+
 ## 8.0.0.0 (April 5, 2024)
 **Bug Fixed in the release:**
 * Pagination on Main DDA control having issue in showing email count on page number and having pagination inconsistency while user search for email on main control.
