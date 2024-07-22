@@ -1,3 +1,39 @@
+## 1.0.0.0 (March 1, 2024)
+**Bugs Fixed in the release:**
+* While forwarding the email from search results emails, attachments were not getting attached to the email.
+* While responding to the emails if any recipients are removed or deleted from the CRM system was throws an error.
+* Pagination Enter icon issue.
+* Unsupported code utilization impacts the execution and user experience in the Form Control and Main control.
+
+**Features introduced in the release:**
+* **Highlight the Email record on the Form level control when the user opens the email record**: We've implemented a new feature that highlights the selected email item when a user opens it for reading.
+* **(Pre-Deployment utility file) Removed Manual steps from the Installation manual such as increasing email storage size to 15000 and running manual PowerShell script**: We've minimized the size of the executable file, enabling us to maintain default user settings for email configuration, and eliminating the need for manual adjustments of CRM email settings during product installation on new environments.
+
+***
+
+## 6.0.0.0 (February 23, 2024)
+**Bugs Fixed in the release:**
+* While downloading the .zip file email description field is not populated in CRM.
+* While switching between pages emails were getting populated for related contacts as well, even the show-related contacts toggle was not turned on.
+* Set-up utility execution was inconsistent while running.
+* Set-up utility execution was inconsistent while running in non-English environments.
+* Unsupported code utilization impacts the execution and user experience in the outlook view.
+
+**Features introduced in the release:**
+* **Improved email display on form-level emails in Outlook view**: We have made significant enhancements to the Outlook view based on valuable feedback 
+received from users:
+
+**Date Field Placement:** The date field has been relocated to the left-hand side of the email list, and the date format is now dynamically set based on CRM user settings.
+
+**Attachment Indicator:** An attachments icon is now displayed in the email view, allowing users to easily identify emails containing attachments.
+
+**Improved Pagination:** Pagination functionality has been enhanced to enable users to navigate directly to their desired page, with added validation for pagination inputs.
+
+**Email Type Icons:** Icons distinguishing incoming and outgoing emails have been introduced for better visual differentiation.
+* **Setup utility enhancement for user input in CRM URL and SharePoint View creation**: We have introduced a user input field within the Setup Utility executable file, empowering users to customize their experience by specifying the desired list name and controlling view creation through simple user inputs.
+
+***
+
 ## 5.0.0.0 (November 9, 2023)
 **Bugs Fixed in the release:**
 * While forwarding emails from DDA, attachments are not getting attached to an email.
@@ -44,7 +80,7 @@ _**Note:** "Please be aware that at the moment, this feature is accessible exclu
 
 ***
 
-## Release 1.0.0.0
+## 1.0.0.0
 This is first official release of DDA to show emails migrated from Dataverse to SharePoint online. Below are the core features included in the first release.
 * First control is Main PCF control that shows all emails with ability to folder records.
 * Second control is a form level PCF control that shows emails in record's context.
