@@ -1,9 +1,10 @@
 ## 5.0.0.0 (November 9, 2023)
-### Bugs Fixed in the release:
+**Bugs Fixed in the release:**
 * While forwarding emails from DDA, attachments are not getting attached to an email.
 * When the system does not have records to display on the user interface, the 'No records found' popup message does not appear.
 * When the Solution is installed on a different environment, SharePoint attachment gives issues with broken links while fetching attachments.
-### Features introduced in the release:
+
+**Features introduced in the release:**
 * **Display only Archived emails on DDA control**: We've recently added a new feature to DDA (Dataverse Data Archiver) control, allowing users to choose a specific viewing mode that exclusively displays deleted or archived emails. This enhancement empowers users with the capability to access historical email records, providing valuable insights into older messages.
 * **Acknowledgement of Failed Delivery for Email Archival process**: We've implemented a new functionality that allows you to easily track the status of email archival processes. This feature provides information on the number of emails that failed to migrate to SharePoint as well as the number of successful migrations. This count is displayed on a weekly basis, enabling a quick and comprehensive overview of any migration issues. This helps us identify and address failed email migrations promptly, ensuring that data consistency remains intact.
 _**Note:** "Please be aware that at the moment, this feature is accessible exclusively to Nebulaa administrators._
@@ -13,9 +14,10 @@ _**Note:** "Please be aware that at the moment, this feature is accessible exclu
 ***
 
 ## 4.1.0.0 (September 12, 2023)
-### Bugs Fixed in the release:
+**Bugs Fixed in the release:**
 * An issue with the Email Description Field During Migration. During the migration of emails from Dataverse to SharePoint, we encountered an issue related to the Email Description field. This issue arose when the description field contained an excessive amount of Data, causing disruptions in the migration process.
-### Features introduced in the release:
+
+**Features introduced in the release:**
 * **Enhanced Email Visibility for Company/Account Entities**: This functionality offers a seamless user experience, allowing you to effortlessly toggle the display of related contact emails at the form level. By doing so, users get a comprehensive view of all emails belonging to the account, including those from related contacts, in one consolidated location. This feature empowers users by providing a holistic perspective on account-related communication, facilitating better insights, and streamlined communication management.
 * **Streamlined SharePoint Configuration Settings**: We have introduced a dedicated page for SharePoint configuration settings. This significant improvement eliminates the need to navigate through multiple steps to access SharePoint configuration settings, as was required in previous versions. Now, users can conveniently access and manage SharePoint configuration settings through a single, dedicated page, simplifying the configuration process and saving valuable time. This enhancement ensures a more user-friendly experience and facilitates efficient management of SharePoint settings.
 * **Enhanced Filtering Capability for Form-Level Entities**: We have added a robust filtering feature to form-level entities, including Account, Contact, etc. With this enhancement, users can now efficiently filter emails based on their specific criteria and preferences. This feature empowers users to access and visualize filtered email data tailored to their unique needs, enhancing the overall usability of the application.
@@ -26,7 +28,7 @@ _**Note:** "Please be aware that at the moment, this feature is accessible exclu
 ***
 
 ## 3.9.0.0 (August 23, 2023)
-### Bugs Fixed in the release:
+**Bugs Fixed in the release:**
 * An inconsistency existed between time zone format of D365 and SharePoint. This discrepancy resulted in inaccurate email date information being displayed.
 * The sorting functionality for email records was not functioning correctly. The sorting was performed only on the displayed table records rather than all email records.
 * The solution had unused components which were resulting in the solution size.
@@ -34,7 +36,8 @@ _**Note:** "Please be aware that at the moment, this feature is accessible exclu
 * The table sorting functionality posed an issue when applied to multiple selected email records. In this scenario, the sorting process affected only the unselected records, leaving out those that were chosen.
 * The emails of users who do not have Nebulaa-D365 Storage Management security role assigned; their respective emails were not getting Archived to SharePoint.
 * The sorting functionality was functioning correctly in terms of arranging records in ascending or descending order. However, there was a mismatch between the sorting icons and the actual sorting order. For instance, applying an ascending sort displayed the descending icon and vice versa.
-### Features introduced in the release:
+
+**Features introduced in the release:**
 * **Logging Email Archival Failures**: We have initiated the process of generating failure logs for emails within the "Email migration log" table. This log provides a comprehensive list of emails that have encountered failures, along with corresponding failure details.
 * **Failure Description for Email Migration Logs**: Within the description box of the email migration log, failure messages related to email migration will now be presented along with detailed information. This informative content will express the precise reasons behind the record's failure in the migration process, thereby aiding users in comprehending the root cause of the failure.
 * **Automated installation**: Introduced package deployer and Console App Setup Utility to reduce manual steps during installation and setup.
