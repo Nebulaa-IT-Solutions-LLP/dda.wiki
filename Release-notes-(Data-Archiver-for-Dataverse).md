@@ -1,3 +1,22 @@
+## 10.0.0.0 (May 24, 2024)
+**Bug Fixed in the release:**
+* When switching between entities like Account or Contact, search criteria and filtering were not resetting to null, including sorting.
+* Emails without a description or body content displayed the text "Null" instead of being blank.
+* Emails that failed to migrate had to be manually migrated to SharePoint by users.
+* Excessive spacing at the bottom of form-level controls caused poor UI appearance and unnecessary scrolling.
+* Encountering error with exporting emails with no subjects to a ZIP file.
+
+**Features introduced in the release:**
+* **DDA Main control revamping and enhanced user experience**: Previously, the Main DDA control experienced delays in loading data and encountered intermittent UI issues. We have identified the issues and revamp both the code and UI of the Main control, resulting in quicker loading times and seamless display of all email records.
+* **Deprecating the old form view control and introduced the new form level control as Outlook**: Previously, the form control we utilized is deprecated now. Recently, we introduced a new view control for forms, offering an Outlook email-like experience. This enhancement has led to a more satisfying UI experience for users.
+* **Export to Zip feature enhancement**: We've upgraded the Export to Zip feature. Now, when users export emails to Zip, it's queued, and results are displayed on the "View submitted request" page after a short delay. This enhancement ensures the system operates smoothly without encountering throttling errors.
+* **Introducing the Export to Zip feature on form level control**:  Previously, the Export feature was unavailable at the form level control. Now, users have the option to export emails using the form level control, facilitating easier access to this functionality.
+* **Show only archive toggle default setting can be changed by user**: Previously, the "Show only archived email" toggle was defaulting to "on" and was not configurable for users. Now, we've enabled this feature within the Configuration, allowing users to adjust this setting according to their preferences.
+* **Email attachments are accessible to any user within the organization**: Previously, email attachments were only accessible to users with SharePoint access. We've now implemented security measures so that attachments can be accessed by any user within the organization.
+* **DDA Configuration page update**: The configuration page has been revamped to include additional features. It now shows SharePoint settings, documentation, executable files, default settings, product information, license activation status, and contact information. All these features are now configured in one place for easier access.
+
+***
+
 ## 9.0.0.0 (May 2, 2024)
 **Bug Fixed in the release:**
 * Encountering error with exporting emails with no subjects to a ZIP file.
