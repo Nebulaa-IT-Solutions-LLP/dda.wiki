@@ -1,3 +1,17 @@
+## 5.0.0.0 (November 9, 2023)
+### Bugs Fixed in the release:
+* While forwarding emails from DDA, attachments are not getting attached to an email.
+* When the system does not have records to display on the user interface, the 'No records found' popup message does not appear.
+* When the Solution is installed on a different environment, SharePoint attachment gives issues with broken links while fetching attachments.
+### Features introduced in the release:
+* **Display only Archived emails on DDA control**: We've recently added a new feature to DDA (Dataverse Data Archiver) control, allowing users to choose a specific viewing mode that exclusively displays deleted or archived emails. This enhancement empowers users with the capability to access historical email records, providing valuable insights into older messages.
+* **Acknowledgement of Failed Delivery for Email Archival process**: We've implemented a new functionality that allows you to easily track the status of email archival processes. This feature provides information on the number of emails that failed to migrate to SharePoint as well as the number of successful migrations. This count is displayed on a weekly basis, enabling a quick and comprehensive overview of any migration issues. This helps us identify and address failed email migrations promptly, ensuring that data consistency remains intact.
+_**Note:** "Please be aware that at the moment, this feature is accessible exclusively to Nebulaa administrators._
+* **Modifications in SharePoint configuration page & renamed as DDA configuration**: We've implemented improvements to the design and user interface of the configuration page. These enhancements involve renaming toggle buttons and selectively hiding elements that are not in use when certain toggles are activated or deactivated.
+* ** Enabled Auditing on the DDA configuration page**: We've activated auditing for all fields on the DDA configuration page. This means that any modifications made to the configuration settings will be recorded in the audit history, along with user information.
+
+***
+
 ## 4.1.0.0 (September 12, 2023)
 ### Bugs Fixed in the release:
 * An issue with the Email Description Field During Migration. During the migration of emails from Dataverse to SharePoint, we encountered an issue related to the Email Description field. This issue arose when the description field contained an excessive amount of Data, causing disruptions in the migration process.
