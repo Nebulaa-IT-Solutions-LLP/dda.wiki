@@ -1,4 +1,22 @@
-## 1.0.0.0 (March 1, 2024)
+## 8.0.0.0 (April 5, 2024)
+**Bug Fixed in the release:**
+* Pagination on Main DDA control having issue in showing email count on page number and having pagination inconsistency while user search for email on main control.
+* SharePoint configuration was showing ClientID and Tenant ID together in one field.
+* Outlook control, pagination allowing user to enter the -ve numbers.
+* The Outlook DDA control fails to retain entered numbers when users search for specific page number.
+* n previous versions of the Old DDA control, there was an issue with pagination where the page number wouldn't update after a user performed a search while on a different page.
+* When opening an email in the Form level control, if the user scrolls to the bottom and then clicks on another email to open, the newly opened email's focus is also at the bottom of the email body due to the previous email being scrolled to the bottom.
+
+**Features introduced in the release:**
+* **Showing child account and associate entity emails on the Account form level view**: Earlier system was only showing emails which are directly related to Account entity and Emails of related contacts of that account, in this enhancement we have started showing emails of child account and associated entity with the account-on-Account form level view. Now it Is easy to find all associated emails of any account in one place.
+* **On form level control, opening first email by default and easy navigation using up and down arrow keys**: On Outlook control user has to open email record manually, and navigation was possible only using mouse hover, now very first email is opened by default and emails list can be accessible using up and down arrow keys.
+* **Searching enhancement: user can search with free text**: Till last release on both DDA controls user has to search with full text, then only system was giving a result now we have enhanced the search function in such a way that user can easily search with free text and system can give accurate results.
+* **UI enhancement in toggle and sorting buttons**: Earlier these UI of these toggle was bit confusing to user, now we have added separator between these buttons which leads to avoid confusing and gives better look and feel.
+* **Licensing validation on email archival**: System can read active/inactive license on instance and based on that if license is inactive, it pauses the email archival process.
+
+***
+
+## 7.0.0.0 (March 1, 2024)
 **Bugs Fixed in the release:**
 * While forwarding the email from search results emails, attachments were not getting attached to the email.
 * While responding to the emails if any recipients are removed or deleted from the CRM system was throws an error.
