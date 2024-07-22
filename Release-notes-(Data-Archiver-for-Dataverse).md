@@ -1,3 +1,16 @@
+## 4.1.0.0 (September 12, 2023)
+### Bugs Fixed in the release:
+* An issue with the Email Description Field During Migration. During the migration of emails from Dataverse to SharePoint, we encountered an issue related to the Email Description field. This issue arose when the description field contained an excessive amount of Data, causing disruptions in the migration process.
+### Features introduced in the release:
+* **Enhanced Email Visibility for Company/Account Entities**: This functionality offers a seamless user experience, allowing you to effortlessly toggle the display of related contact emails at the form level. By doing so, users get a comprehensive view of all emails belonging to the account, including those from related contacts, in one consolidated location. This feature empowers users by providing a holistic perspective on account-related communication, facilitating better insights, and streamlined communication management.
+* **Streamlined SharePoint Configuration Settings**: We have introduced a dedicated page for SharePoint configuration settings. This significant improvement eliminates the need to navigate through multiple steps to access SharePoint configuration settings, as was required in previous versions. Now, users can conveniently access and manage SharePoint configuration settings through a single, dedicated page, simplifying the configuration process and saving valuable time. This enhancement ensures a more user-friendly experience and facilitates efficient management of SharePoint settings.
+* **Enhanced Filtering Capability for Form-Level Entities**: We have added a robust filtering feature to form-level entities, including Account, Contact, etc. With this enhancement, users can now efficiently filter emails based on their specific criteria and preferences. This feature empowers users to access and visualize filtered email data tailored to their unique needs, enhancing the overall usability of the application.
+* **User-Controlled Email Deletion and Archival Pause**: We introduce a new feature that provides users with greater control over their email management. With this enhancement, users now have the ability to enable or disable email deletion from Dataverse and pause email archival to SharePoint using a simple toggle switch.
+* ** Email Operations - Reply, Reply All, and Forward on DDA controls**: We have introduced a significant enhancement that simplifies email operations. Users can now perform actions such as Reply, Reply All, and Forward directly from the DDA interface, mirroring the functionality of MS Dynamics' out-of-the-box (OOB) email timeline.
+* **Custom FetchXML Configuration for Bulk Email Deletion**:  We introduced a powerful new feature that allows users to tailor their email deletion criteria according to their unique requirements. With this enhancement, users can configure their own custom FetchXML for the Email deletion job.
+
+***
+
 ## 3.9.0.0 (August 23, 2023)
 ### Bugs Fixed in the release:
 * An inconsistency existed between time zone format of D365 and SharePoint. This discrepancy resulted in inaccurate email date information being displayed.
