@@ -1,3 +1,18 @@
+## 11.0.0.0 (July 12, 2024)
+**Bug Fixed in the release:**
+* The DDA Outlook control had UI issues related to zooming in and out, and there was a noticeable black space.
+* Emails with specific attachments were not being migrated to SharePoint.
+* Images stored in Azure Blob Storage were getting cropped in the DDA view.
+* The main DDA control filter was having issues with the selection of option values. When clicking on "Show more options," the previously selected options were getting unselected.
+
+**Features introduced in the release:**
+* **Error Logging Method and Download log Capabilities for Errors**: Previously, the DDA controls did not have an error logging mechanism, making it difficult for users to understand and receive proper support for the errors they encountered. We have now implemented a feature that logs errors and allows users to download these error logs for better support and troubleshooting.
+* **DDA Analytics for Email Migration Count**: We have implemented a feature that allows users to see the success and failure counts of email migrations. This helps users understand the analytics of the email migration process.
+* **Changes in Installation Process due to SharePoint App Authentication Deprecation**: We have updated the installation process by modifying the SharePoint app creation steps in accordance with Microsoft's recommendations.
+* **UI Changes to DDA Main Control**: We have implemented UI enhancements, including displaying the selected email count and freezing the table header to improve the user experience.
+
+***
+
 ## 10.0.0.0 (May 24, 2024)
 **Bug Fixed in the release:**
 * When switching between entities like Account or Contact, search criteria and filtering were not resetting to null, including sorting.
